@@ -1,0 +1,14 @@
+{
+  "name": "Ryn's test packs",
+  "packs": [
+    {
+      "id": "ryn.repo-test",
+      "name": "Repo Test",
+      "version": "1.0.0",
+      "author": "Ryn",
+      "description": "A test pack from my repository.",
+      "url": "packs/ryn.repo-test-1.0.0.zip",
+      "sha256": "PASTE-THE-HASH-HERE"
+    }
+  ]
+}
